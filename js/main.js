@@ -5,6 +5,7 @@ import { jobs } from './data/jobs.js';
 import { projects } from './data/projects.js';
 import { createJobPaper } from './papers/job.js';
 import { createProjectPaper } from './papers/project.js';
+import { createReader } from './reader/reader.js';
 
 const find = (selector) => document.querySelector(selector);
 
@@ -17,3 +18,14 @@ find('[data-papers="projects"]').append(...projectPapers.map(({ node }) => node)
 
 Object.entries(drawings).forEach(([layer, pieces]) => renderDrawings(find(`[data-drawings="${layer}"]`), pieces));
 createFilter(find('[data-filter]'), papers);
+
+const reader = createReader({
+  dialog: find('[data-reader]'),
+  sheet: find('[data-reader-sheet]'),
+  content: find('[data-reader-content]'),
+  closeButton: find('[data-reader-close]'),
+});
+
+papers.forEach((paper) => {
+  paper.node.addEventListener('click', () => reader.open(paper));
+});

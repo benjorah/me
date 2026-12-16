@@ -1,0 +1,12 @@
+import { jobs } from './data/jobs.js';
+import { projects } from './data/projects.js';
+import { createJobPaper } from './papers/job.js';
+import { createProjectPaper } from './papers/project.js';
+
+const find = (selector) => document.querySelector(selector);
+
+const jobPapers = jobs.map(createJobPaper);
+const projectPapers = projects.map(createProjectPaper);
+
+find('[data-papers="jobs"]').append(...jobPapers.map(({ node }) => node));
+find('[data-papers="projects"]').append(...projectPapers.map(({ node }) => node));

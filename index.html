@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Your name], senior software engineer</title>
+  <meta name="description" content="Work and personal projects by [Your name], a senior software engineer with ten years of experience.">
+  <meta name="theme-color" content="#cfd4d3">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&family=Nanum+Pen+Script&display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/board.css">
+  <link rel="stylesheet" href="css/drawings.css">
+  <link rel="stylesheet" href="css/stationery.css">
+  <link rel="stylesheet" href="css/papers.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/tray.css">
+  <link rel="stylesheet" href="css/reader.css">
+
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <svg class="offscreen" aria-hidden="true">
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/>
+      <feDisplacementMap in="SourceGraphic" scale="7"/>
+    </filter>
+  </svg>
+
+  <div class="frame">
+    <main class="board">
+      <svg class="ink" data-ink aria-hidden="true"></svg>
+
+      <header class="intro">
+        <div class="intro__text">
+          <h1 class="intro__name">Hi, I’m [Your name].</h1>
+          <p class="intro__summary">I’m a senior software engineer. I’ve spent ten years building software that people rely on.</p>
+          <p class="intro__hint">
+            <span class="wide-only">Click a paper to read it, or drag it around. The markers work too.</span>
+            <span class="narrow-only">Tap a paper to read it.</span>
+          </p>
+          <div class="filter" data-filter role="group" aria-label="Filter by technology"></div>
+        </div>
+        <div class="drawings drawings--intro" data-drawings="intro" aria-hidden="true"></div>
+      </header>
+
+      <section class="section section--work" id="work">
+        <h2 class="section__title">Built at work</h2>
+        <div class="papers" data-papers="jobs"></div>
+        <div class="drawings drawings--work" data-drawings="work" aria-hidden="true"></div>
+      </section>
+
+      <section class="section section--personal" id="personal">
+        <h2 class="section__title">Built for myself</h2>
+        <div class="papers" data-papers="projects"></div>
+        <div class="drawings drawings--personal" data-drawings="personal" aria-hidden="true"></div>
+
+        <aside class="contact" id="contact">
+          <span class="magnet" aria-hidden="true"></span>
+          <h2 class="contact__title">Say hello</h2>
+          <a class="contact__link" href="#contact">[Your email]</a>
+          <a class="contact__link" href="https://github.com/benjorah">GitHub</a>
+          <a class="contact__link" href="#contact">LinkedIn</a>
+        </aside>
+      </section>
+
+      <noscript><p class="intro__hint">The papers on this board need JavaScript to show up.</p></noscript>
+    </main>
+  </div>
+
+  <footer class="tray">
+    <div class="tray__markers wide-only" role="group" aria-label="Markers">
+      <button class="marker marker--blue" type="button" data-marker="blue" aria-pressed="false" aria-label="Draw with the blue marker"></button>
+      <button class="marker marker--black" type="button" data-marker="black" aria-pressed="false" aria-label="Draw with the black marker"></button>
+      <button class="marker marker--red" type="button" data-marker="red" aria-pressed="false" aria-label="Draw with the red marker"></button>
+      <button class="marker marker--green" type="button" data-marker="green" aria-pressed="false" aria-label="Draw with the green marker"></button>
+      <button class="eraser" type="button" data-eraser>Erase</button>
+    </div>
+    <nav class="tray__nav" aria-label="Main">
+      <a class="tray__link" href="#work">Work</a>
+      <a class="tray__link" href="#personal">Personal</a>
+      <a class="tray__link" href="#contact">Contact</a>
+    </nav>
+  </footer>
+
+  <dialog class="reader" data-reader aria-labelledby="reader-title">
+    <article class="reader__sheet stationery" data-reader-sheet>
+      <button class="reader__close" type="button" data-reader-close>Put it back</button>
+      <div class="reader__content" data-reader-content></div>
+    </article>
+  </dialog>
+</body>
+</html>

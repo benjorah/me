@@ -1,5 +1,6 @@
 import { renderDrawings } from './board/drawings.js';
 import { createFilter } from './board/filter.js';
+import { createMarkers } from './board/markers.js';
 import { drawings } from './data/drawings.js';
 import { jobs } from './data/jobs.js';
 import { projects } from './data/projects.js';
@@ -30,4 +31,10 @@ const reader = createReader({
 papers.forEach((paper) => {
   makeDraggable(paper.node);
   paper.node.addEventListener('click', () => reader.open(paper));
+});
+
+createMarkers({
+  ink: find('[data-ink]'),
+  markers: [...document.querySelectorAll('[data-marker]')],
+  eraser: find('[data-eraser]'),
 });

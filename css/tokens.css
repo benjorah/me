@@ -1,0 +1,24 @@
+:root {
+  --wall: #cfd4d3;
+  --frame: #aeb5b8;
+  --board: #f8faf9;
+
+  --ink: #23282b;
+  --marker-blue: #1f55b5;
+  --marker-black: #2b2f33;
+  --marker-red: #c62f2f;
+  --marker-green: #1d7d4a;
+
+  /* How strongly the background drawings show, from 0 to 1. */
+  --drawing-strength: 0.7;
+
+  --font-hand: "Nanum Pen Script", cursive;
+  --font-print: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --shadow-hanging: 0 2px 3px rgb(30 40 45 / 0.22), 0 14px 26px rgb(30 40 45 / 0.26);
+  --shadow-lifted: 0 4px 6px rgb(30 40 45 / 0.12), 0 34px 46px rgb(30 40 45 / 0.34);
+  --shadow-small: 0 3px 5px rgb(30 40 45 / 0.4);
+
+  --ease-snap: cubic-bezier(0.3, 1.5, 0.5, 1);
+}

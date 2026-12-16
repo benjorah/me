@@ -1,4 +1,5 @@
 import { renderDrawings } from './board/drawings.js';
+import { createFilter } from './board/filter.js';
 import { drawings } from './data/drawings.js';
 import { jobs } from './data/jobs.js';
 import { projects } from './data/projects.js';
@@ -9,8 +10,10 @@ const find = (selector) => document.querySelector(selector);
 
 const jobPapers = jobs.map(createJobPaper);
 const projectPapers = projects.map(createProjectPaper);
+const papers = [...jobPapers, ...projectPapers];
 
 find('[data-papers="jobs"]').append(...jobPapers.map(({ node }) => node));
 find('[data-papers="projects"]').append(...projectPapers.map(({ node }) => node));
 
 Object.entries(drawings).forEach(([layer, pieces]) => renderDrawings(find(`[data-drawings="${layer}"]`), pieces));
+createFilter(find('[data-filter]'), papers);

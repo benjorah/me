@@ -121,9 +121,12 @@
   line-height: 26px;
 }
 
+.paper--job .stationery--blueprint {
+  padding: 39px 26px 26px;
+}
+
 .paper--job .stationery--legal {
-  padding-left: 50px;
-  padding-right: 18px;
+  padding: 39px 18px 22px 50px;
 }
 
 .paper--job .paper__title {
@@ -198,13 +201,13 @@
 
 @media (min-width: 1240px) {
   .section--work {
-    --paper-gap: 86px;
-    --side-space: 84px;
+    --paper-gap: 78px;
+    --side-space: 56px;
   }
 
   .section--personal {
-    --paper-gap: 118px;
-    --side-space: 240px;
+    --paper-gap: 88px;
+    --side-space: 216px;
   }
 
   .papers {

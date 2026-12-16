@@ -90,12 +90,12 @@
 
   .drawing--bugs {
     top: 124px;
-    right: -14px;
+    right: -44px;
   }
 
   .drawing--gear {
     top: 272px;
-    right: -32px;
+    right: -60px;
   }
 
   .drawing--tree,
@@ -110,6 +110,10 @@
     top: 108px;
     left: var(--second-gap);
     translate: -50%;
+  }
+
+  .drawing--tic-tac-toe {
+    width: 76px;
   }
 
   .drawing--truss {

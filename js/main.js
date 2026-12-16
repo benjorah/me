@@ -3,6 +3,7 @@ import { createFilter } from './board/filter.js';
 import { drawings } from './data/drawings.js';
 import { jobs } from './data/jobs.js';
 import { projects } from './data/projects.js';
+import { makeDraggable } from './papers/dragging.js';
 import { createJobPaper } from './papers/job.js';
 import { createProjectPaper } from './papers/project.js';
 import { createReader } from './reader/reader.js';
@@ -27,5 +28,6 @@ const reader = createReader({
 });
 
 papers.forEach((paper) => {
+  makeDraggable(paper.node);
   paper.node.addEventListener('click', () => reader.open(paper));
 });

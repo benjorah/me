@@ -60,11 +60,13 @@
   color: var(--marker-blue);
   font-size: 31px;
   line-height: 1.02;
+  text-wrap: pretty;
 }
 
 .intro__hint {
   font-size: 26px;
   line-height: 1.05;
+  text-wrap: pretty;
 }
 
 .filter {

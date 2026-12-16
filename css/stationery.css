@@ -1,0 +1,10 @@
+/* Printed lines use --line-rgb and --line-strength, which js/papers/theme.js sets from the paper's color. */
+
+.stationery {
+  position: relative;
+  background-color: var(--paper);
+  color: var(--paper-ink);
+}
+
+.stationery--blueprint,
+.stationery--engineering,

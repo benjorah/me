@@ -1,0 +1,116 @@
+.tray {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+  margin: 0 4px;
+  padding: 5px 24px;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(#dde1e2, #b4bbbe 18%, #c5cbcd 60%, #959da1);
+  box-shadow: 0 -3px 8px rgb(30 40 45 / 0.18);
+}
+
+.tray__nav {
+  display: flex;
+  flex: 1;
+  justify-content: space-around;
+  font-weight: 500;
+}
+
+.tray__link {
+  padding: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.tray__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.marker {
+  width: 112px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  display: flex;
+  align-items: center;
+  transition: translate 0.15s;
+}
+
+.marker[aria-pressed="true"] {
+  translate: 0 -12px;
+}
+
+.marker::before,
+.marker::after {
+  content: "";
+  box-shadow: 0 3px 4px rgb(30 40 45 / 0.35);
+}
+
+.marker::before {
+  width: 72px;
+  height: 18px;
+  border-radius: 4px 0 0 4px;
+  background: linear-gradient(#fff, #e9ecec 60%, #c9cfd1);
+}
+
+.marker::after {
+  width: 36px;
+  height: 20px;
+  border-radius: 0 5px 5px 0;
+  background: linear-gradient(rgb(255 255 255 / 0.35), transparent 45%), var(--cap);
+}
+
+.marker--blue {
+  --cap: var(--marker-blue);
+}
+
+.marker--black {
+  --cap: var(--marker-black);
+}
+
+.marker--red {
+  --cap: var(--marker-red);
+}
+
+.marker--green {
+  --cap: var(--marker-green);
+}
+
+.eraser {
+  width: 104px;
+  height: 44px;
+  border: 0;
+  border-bottom: 12px solid #f1f1ec;
+  border-radius: 4px;
+  background: var(--marker-black);
+  box-shadow: var(--shadow-small);
+  color: #fff;
+  font-size: 14px;
+  line-height: 1;
+}
+
+@media (min-width: 640px) {
+  .tray {
+    min-height: 68px;
+    margin: 0 12px;
+  }
+}
+
+@media (min-width: 1240px) {
+  .tray__markers {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .tray__nav {
+    flex: none;
+    gap: 14px;
+  }
+}

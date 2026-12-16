@@ -1,0 +1,141 @@
+.drawings {
+  --scale: 0.63;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  max-width: 560px;
+  margin: 24px auto 0;
+  opacity: var(--drawing-strength);
+  font-family: var(--font-hand);
+  pointer-events: none;
+}
+
+.drawing {
+  display: block;
+  width: calc(var(--width) * var(--scale) * 1px);
+  max-width: 100%;
+  overflow: visible;
+}
+
+.drawing__strokes {
+  fill: none;
+  filter: url("#hand-drawn");
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+.drawing__strokes path {
+  stroke: var(--marker);
+}
+
+.drawing text {
+  fill: var(--marker);
+}
+
+.drawing--tree,
+.drawing--conversation,
+.drawing--truss {
+  display: none;
+}
+
+.drawing--loop {
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .drawings {
+    --scale: 1;
+  }
+}
+
+/* On a wide board the drawings fill the gaps between the papers. */
+@media (min-width: 1240px) {
+  .drawings {
+    --scale: 0.8;
+
+    display: block;
+    max-width: none;
+    margin: 0;
+  }
+
+  .drawings--intro {
+    flex: none;
+    margin: 6px -24px 0 0;
+  }
+
+  .drawings--work,
+  .drawings--personal {
+    --column: calc((100% - var(--side-space) - 2 * var(--paper-gap)) / 3);
+    --first-gap: calc(var(--column) + var(--paper-gap) / 2);
+    --second-gap: calc(2 * var(--column) + 1.5 * var(--paper-gap));
+
+    position: absolute;
+    inset: 0;
+  }
+
+  .drawings--work .drawing,
+  .drawings--personal .drawing {
+    position: absolute;
+    display: block;
+  }
+
+  .drawing--graph {
+    top: -148px;
+    right: 0;
+  }
+
+  .drawing--bugs {
+    top: 124px;
+    right: -14px;
+  }
+
+  .drawing--gear {
+    top: 272px;
+    right: -32px;
+  }
+
+  .drawing--tree,
+  .drawing--tic-tac-toe {
+    top: 112px;
+    left: var(--first-gap);
+    translate: -50%;
+  }
+
+  .drawing--conversation,
+  .drawing--states {
+    top: 108px;
+    left: var(--second-gap);
+    translate: -50%;
+  }
+
+  .drawing--truss {
+    top: calc(100% + 8px);
+    left: 48%;
+  }
+
+  .drawing--warning {
+    top: calc(100% + 44px);
+    right: -24px;
+  }
+
+  .drawing--todo {
+    top: 72px;
+    right: -20px;
+  }
+
+  .drawing--loop {
+    top: calc(100% + 18px);
+    left: 28%;
+    margin: 0;
+  }
+}
+
+@media (min-width: 1440px) {
+  .drawings {
+    --scale: 1;
+  }
+}

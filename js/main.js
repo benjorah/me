@@ -1,3 +1,5 @@
+import { renderDrawings } from './board/drawings.js';
+import { drawings } from './data/drawings.js';
 import { jobs } from './data/jobs.js';
 import { projects } from './data/projects.js';
 import { createJobPaper } from './papers/job.js';
@@ -10,3 +12,5 @@ const projectPapers = projects.map(createProjectPaper);
 
 find('[data-papers="jobs"]').append(...jobPapers.map(({ node }) => node));
 find('[data-papers="projects"]').append(...projectPapers.map(({ node }) => node));
+
+Object.entries(drawings).forEach(([layer, pieces]) => renderDrawings(find(`[data-drawings="${layer}"]`), pieces));

@@ -3,6 +3,10 @@ import { arrow, box } from './shapes.js';
 const REVIEW_DAYS_X = [30, 80, 150, 270];
 const reviewTick = (x) => `M${x} 134v12`;
 
+const QUALITY_ROWS_Y = [38, 73, 108];
+const PIECES_PER_ROW = 4;
+const pieceRow = (y) => Array.from({ length: PIECES_PER_ROW }, (_, index) => box(102 + index * 24, y, 20, 18)).join('');
+
 export const diagrams = {
   listenAndRepeat: {
     lines: [
@@ -20,6 +24,22 @@ export const diagrams = {
       { x: 55, y: 158, text: '2 days' },
       { x: 115, y: 158, text: '4 days' },
       { x: 210, y: 158, text: '1 week' },
+    ],
+  },
+  videoPieces: {
+    lines: [
+      box(10, 62, 58, 40),
+      arrow(72, 82, 96, 82),
+      ...QUALITY_ROWS_Y.map(pieceRow),
+      arrow(200, 82, 224, 82),
+      box(230, 54, 60, 44),
+      'M230 112h60',
+    ].join(''),
+    highlight: 'M253 66l18 10-18 10zM230 112h34',
+    labels: [
+      { x: 39, y: 82, text: 'video' },
+      { x: 148, y: 146, text: 'pieces' },
+      { x: 260, y: 130, text: 'player' },
     ],
   },
 };

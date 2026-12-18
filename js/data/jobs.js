@@ -4,7 +4,7 @@ export const jobs = [
     company: 'Testlio',
     role: 'Senior Software Engineer',
     years: '2024–now',
-    stack: ['Node.js', 'Python', 'React', 'AWS', 'Kafka', 'LangChain', 'MCP'],
+    stack: ['Node.js', 'Python', 'React', 'AWS', 'Kafka', 'MySQL', 'LangChain', 'MCP'],
     notes: [
       'Designed the AI agent platform that lets customers and testers run their testing work by typing plain requests.',
       'Co-built the MCP server that lets customers connect their own AI assistants to Testlio, with API keys that limit what each one can do.',

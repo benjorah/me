@@ -4,7 +4,7 @@ export const jobs = [
     company: 'Testlio',
     role: 'Senior Software Engineer',
     years: '2024–now',
-    stack: ['Node.js', 'Python', 'React', 'AWS', 'Kafka', 'AI engineering'],
+    stack: ['Node.js', 'Python', 'React', 'AWS', 'Kafka', 'LangChain', 'MCP'],
     notes: [
       'Designed the AI agent platform that lets customers and testers run their testing work by typing plain requests.',
       'Co-built the MCP server that lets customers connect their own AI assistants to Testlio, with API keys that limit what each one can do.',
@@ -21,7 +21,7 @@ export const jobs = [
     company: 'Microsoft',
     role: 'Software Engineer II',
     years: '2021–2024',
-    stack: ['C#', 'React'],
+    stack: ['C#', 'C++', 'React', 'Azure'],
     notes: [
       'Looked after the pipeline that collects billions of events a day from Windows devices, so teams can tell how a new feature is doing as it rolls out.',
       'Built a tool that works out why a device is missing from a rollout. It cut the time to find the cause from 6 weeks to 5 minutes.',

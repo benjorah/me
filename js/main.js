@@ -3,6 +3,7 @@ import { createFilter } from './board/filter.js';
 import { createMarkers } from './board/markers.js';
 import { drawings } from './data/drawings.js';
 import { jobs } from './data/jobs.js';
+import { menu } from './data/menu.js';
 import { projects } from './data/projects.js';
 import { makeDraggable } from './papers/dragging.js';
 import { createJobPaper } from './papers/job.js';
@@ -19,7 +20,7 @@ find('[data-papers="jobs"]').append(...jobPapers.map(({ node }) => node));
 find('[data-papers="projects"]').prepend(...projectPapers.map(({ node }) => node));
 
 Object.entries(drawings).forEach(([layer, pieces]) => renderDrawings(find(`[data-drawings="${layer}"]`), pieces));
-createFilter(find('[data-filter]'), papers);
+createFilter(find('[data-filter]'), papers, menu);
 
 const reader = createReader({
   dialog: find('[data-reader]'),

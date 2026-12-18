@@ -16,4 +16,33 @@ export const jobs = [
     ],
     paper: { stationery: 'blueprint', color: '#25508d', magnet: '#c62f2f' },
   },
+  {
+    id: 'microsoft',
+    company: 'Microsoft',
+    role: 'Software Engineer II',
+    years: '2021–2024',
+    stack: ['C#', 'C++', 'React', 'Azure'],
+    notes: [
+      'Looked after the pipeline that collects billions of events a day from Windows devices, so teams can tell how a new feature is doing as it rolls out.',
+      'Built a tool that works out why a device is missing from a rollout. It cut the time to find the cause from 6 weeks to 5 minutes.',
+      'Built the data service behind a dashboard that shows whether a Windows feature is ready to ship.',
+      'Found and fixed a bug in Windows itself that was holding back telemetry and skewing stability results across millions of devices.',
+      'Ran learning sessions to keep the team up to date on the tools we relied on.',
+    ],
+    paper: { stationery: 'legal', color: '#fff3bd', magnet: '#1d7d4a' },
+  },
+  {
+    id: 'medable',
+    company: 'Medable',
+    role: 'Software Engineer',
+    years: '2019–2021',
+    stack: ['Node.js', 'React', 'MongoDB', 'AWS'],
+    notes: [
+      'Helped start the Validated Instruments team, which turns clinical questionnaires into software for remote trials. The team later grew to about ten engineers.',
+      'Built a drag-and-drop tool that lets people who don’t code put together clinical trial software.',
+      'Wrote a command-line tool that builds an instrument from a JSON template, so other teams could make their own without waiting for an engineer.',
+      'Built a React app where teams request, track and release trial instruments.',
+    ],
+    paper: { stationery: 'engineering', color: '#eaf1dd', magnet: '#1f55b5' },
+  },
 ];

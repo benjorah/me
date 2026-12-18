@@ -3,7 +3,7 @@ export const projects = [
     id: 'bistromots',
     name: 'Bistromots',
     year: '2026',
-    stack: ['React', 'PWA'],
+    stack: ['React'],
     summary: 'A web app for practising French by ear, a few minutes at a time.',
     problem:
       'I was learning French with subtitle and reading apps, and I kept stopping to look words up because I didn’t know enough of them. ' +

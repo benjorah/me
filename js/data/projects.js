@@ -21,4 +21,26 @@ export const projects = [
     diagram: { name: 'listenAndRepeat', accent: '#1f55b5' },
     paper: { stationery: 'plain', color: '#fffefb', magnet: '#e08a1e' },
   },
+  {
+    id: 'hls-streaming',
+    name: 'Video streaming, end to end',
+    year: '2020',
+    stack: ['Node.js', 'Angular', 'FFmpeg'],
+    summary: 'A script that cuts a video into streams at several qualities, and a player that plays them.',
+    problem:
+      'Video sites cut each video into short pieces at several qualities, and the player switches between them as your connection changes. ' +
+      'I wanted to build both halves of that myself.',
+    approach:
+      'The first half is a Node.js script. It uses FFmpeg to turn one video into five qualities, from 360p to 1080p, each cut into pieces a few seconds long, with a playlist that lists them all. ' +
+      'The second half is an Angular player built on hls.js, with my own controls: a seek bar that shows how much has loaded, a volume slider and a quality picker.',
+    outcome:
+      'The player picks a quality by itself and lets you choose one too. ' +
+      'It moves to the next video when one ends, and it tries to recover from a network error instead of stopping.',
+    links: [
+      { label: 'The transcoder', url: 'https://github.com/benjorah/HLS-Transcoder' },
+      { label: 'The player', url: 'https://github.com/benjorah/HLS-VideoPlayer' },
+    ],
+    diagram: { name: 'videoPieces', accent: '#c62f2f' },
+    paper: { stationery: 'graph', color: '#fdfefe', magnet: '#2b2f33' },
+  },
 ];

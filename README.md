@@ -23,6 +23,7 @@ npm test
 | Name, intro, page title and contact links | `index.html` |
 | Jobs | `js/data/jobs.js` |
 | Personal projects | `js/data/projects.js` |
+| Technologies hidden from or renamed in the menu | `js/data/menu.js` |
 | Background drawings | `js/data/drawings.js` |
 | Strength of the drawings and marker colors | `css/tokens.css` |
 

@@ -19,7 +19,7 @@ function renderLinks(links) {
   return element(
     'p',
     { class: 'reader__links' },
-    ...links.map(({ label, url }) => element('a', { class: 'reader__link', href: url }, label)),
+    ...links.map(({ label, url }) => element('a', { class: 'reader__link', href: url, target: '_blank', rel: 'noopener' }, label)),
   );
 }
 

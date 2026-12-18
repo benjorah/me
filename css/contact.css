@@ -1,38 +1,7 @@
 .contact {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  max-width: 250px;
   margin: 40px auto 0;
-  padding: 34px 20px 18px;
-  background: #ffe88a;
-  box-shadow: 0 5px 12px rgb(30 40 45 / 0.22);
-  font-family: var(--font-hand);
-  font-size: 29px;
-  line-height: 1.1;
   rotate: 2.5deg;
   scroll-margin: 32px 0 90px;
-}
-
-.contact .magnet {
-  top: -10px;
-  width: 30px;
-  height: 30px;
-  margin-left: -15px;
-}
-
-.contact__title {
-  margin-bottom: 4px;
-  font-size: 40px;
-  font-weight: 400;
-  line-height: 1;
-}
-
-.contact__link {
-  padding: 6px 0;
-  color: inherit;
 }
 
 @media (min-width: 1240px) {

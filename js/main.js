@@ -16,7 +16,7 @@ const projectPapers = projects.map(createProjectPaper);
 const papers = [...jobPapers, ...projectPapers];
 
 find('[data-papers="jobs"]').append(...jobPapers.map(({ node }) => node));
-find('[data-papers="projects"]').append(...projectPapers.map(({ node }) => node));
+find('[data-papers="projects"]').prepend(...projectPapers.map(({ node }) => node));
 
 Object.entries(drawings).forEach(([layer, pieces]) => renderDrawings(find(`[data-drawings="${layer}"]`), pieces));
 createFilter(find('[data-filter]'), papers);

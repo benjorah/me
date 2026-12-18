@@ -1,0 +1,50 @@
+.note {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 250px;
+  padding: 34px 20px 18px;
+  background: var(--note-color, #ffe88a);
+  box-shadow: 0 5px 12px rgb(30 40 45 / 0.22);
+  font-family: var(--font-hand);
+  font-size: 29px;
+  line-height: 1.1;
+}
+
+.note .magnet {
+  top: -10px;
+  width: 30px;
+  height: 30px;
+  margin-left: -15px;
+}
+
+.note__title {
+  margin-bottom: 4px;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.note__text {
+  padding: 6px 0;
+}
+
+.note__link {
+  padding: 6px 0;
+  color: inherit;
+}
+
+.note--more {
+  --note-color: #f6d3dc;
+  --magnet: var(--marker-blue);
+  margin-top: 8px;
+  rotate: -2deg;
+}
+
+@media (min-width: 1240px) {
+  .note--more {
+    margin-top: 44px;
+  }
+}

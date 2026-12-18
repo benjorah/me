@@ -2,9 +2,8 @@ export const projects = [
   {
     id: 'bistromots',
     name: 'Bistromots',
-    year: '2026',
     stack: ['React', 'PWA'],
-    summary: 'A web app for practising French by ear, a few minutes at a time.',
+    summary: 'A web app for practising French using audio clips, a few minutes at a time.',
     problem:
       'I was learning French with subtitle and reading apps, and I kept stopping to look words up because I didn’t know enough of them. ' +
       'I also only opened those apps when I could sit down and focus, which was not often. ' +
@@ -24,12 +23,11 @@ export const projects = [
   {
     id: 'hls-streaming',
     name: 'Video streaming, end to end',
-    year: '2020',
     stack: ['Node.js', 'Angular', 'FFmpeg'],
-    summary: 'A script that cuts a video into streams at several qualities, and a player that plays them.',
+    summary: 'A video transcoder and player I built to understand how streaming works under the hood.',
     problem:
       'Video sites cut each video into short pieces at several qualities, and the player switches between them as your connection changes. ' +
-      'I wanted to build both halves of that myself.',
+      'I had used streaming for years without knowing how that worked under the hood, so I built both halves myself to find out.',
     approach:
       'The first half is a Node.js script. It uses FFmpeg to turn one video into five qualities, from 360p to 1080p, each cut into pieces a few seconds long, with a playlist that lists them all. ' +
       'The second half is an Angular player built on hls.js, with my own controls: a seek bar that shows how much has loaded, a volume slider and a quality picker.',

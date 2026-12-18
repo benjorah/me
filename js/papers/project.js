@@ -2,12 +2,12 @@ import { renderDiagram } from '../diagrams/render.js';
 import { element } from '../lib/dom.js';
 import { createPaper } from './paper.js';
 
-function renderSummary({ name, year, stack, summary, diagram }) {
+function renderSummary({ name, stack, summary, diagram }) {
   return [
     renderDiagram(diagram.name),
     element('span', { class: 'paper__title' }, name),
     element('span', { class: 'paper__summary' }, summary),
-    element('span', { class: 'paper__meta' }, `${year}, ${stack.join(', ')}`),
+    element('span', { class: 'paper__meta' }, stack.join(', ')),
   ];
 }
 
@@ -23,14 +23,14 @@ function renderLinks(links) {
   );
 }
 
-function renderDetails({ name, year, stack, problem, approach, outcome, links, diagram }) {
+function renderDetails({ name, stack, problem, approach, outcome, links, diagram }) {
   return [
     renderDiagram(diagram.name),
     element(
       'header',
       {},
       element('h2', { class: 'reader__title', id: 'reader-title' }, name),
-      element('p', { class: 'reader__meta' }, `${year}, ${stack.join(', ')}`),
+      element('p', { class: 'reader__meta' }, stack.join(', ')),
     ),
     renderPart('The problem', problem),
     renderPart('What I did', approach),

@@ -24,9 +24,9 @@ export const projects = [
     id: 'hls-streaming',
     name: 'Video streaming, end to end',
     stack: ['Node.js', 'Angular', 'FFmpeg'],
-    summary: 'A video transcoder and player I built to understand how streaming works under the hood.',
+    summary: 'A video transcoder and player I built to understand how adaptive bitrate streaming works under the hood.',
     problem:
-      'Video sites cut each video into short pieces at several qualities, and the player switches between them as your connection changes. ' +
+      'Video sites cut each video into short pieces at several qualities, and the player switches between them as your connection changes. This is called adaptive bitrate streaming. ' +
       'I had used streaming for years without knowing how that worked under the hood, so I built both halves myself to find out.',
     approach:
       'The first half is a Node.js script. It uses FFmpeg to turn one video into five qualities, from 360p to 1080p, each cut into pieces a few seconds long, with a playlist that lists them all. ' +

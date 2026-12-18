@@ -3,9 +3,11 @@ import { createPaper } from './paper.js';
 
 const NOTES_ON_PAPER = 3;
 
+const heading = (company) => `At ${company}`;
+
 function renderSummary({ company, role, years, stack, notes }) {
   return [
-    element('span', { class: 'paper__title' }, company),
+    element('span', { class: 'paper__title' }, heading(company)),
     element('span', { class: 'paper__role' }, role),
     element('span', { class: 'paper__meta' }, years),
     element(
@@ -22,7 +24,7 @@ function renderDetails({ company, role, years, stack, notes }) {
     element(
       'header',
       {},
-      element('h2', { class: 'reader__title', id: 'reader-title' }, company),
+      element('h2', { class: 'reader__title', id: 'reader-title' }, heading(company)),
       element('p', { class: 'reader__role' }, role),
       element('p', { class: 'reader__meta' }, `${years}, ${stack.join(', ')}`),
     ),
